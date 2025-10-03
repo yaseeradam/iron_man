@@ -19,7 +19,7 @@ const featureLinks = [
     icon: <Users className="size-8 text-accent" />,
   },
   {
-    title: "Concept Art Gallery",
+    title: "My Gallery",
     description: "Schematics & behind-the-scenes visuals.",
     href: "/gallery",
     icon: <GalleryHorizontal className="size-8 text-accent" />,

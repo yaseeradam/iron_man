@@ -7,7 +7,7 @@ export default function GalleryPage() {
   return (
     <div className="container py-12 md:py-16">
       <div className="text-center mb-12">
-        <h1 className="text-4xl md:text-5xl font-headline font-bold">Concept Art Gallery</h1>
+        <h1 className="text-4xl md:text-5xl font-headline font-bold">My Gallery</h1>
         <p className="mt-2 text-muted-foreground md:text-lg">A high-resolution gallery of concept art and schematics.</p>
       </div>
       
