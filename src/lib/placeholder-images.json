@@ -1,3 +1,142 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-landing",
+      "description": "Iron Man flying through a futuristic city",
+      "imageUrl": "https://images.unsplash.com/photo-1626278664285-f796b9ee7806?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxpcm9uJTIwbWFufGVufDB8fHx8MTc1OTQ3MDMwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iron man"
+    },
+    {
+      "id": "suit-mark-1",
+      "description": "Iron Man Mark I suit",
+      "imageUrl": "https://images.unsplash.com/photo-1620075266917-2c5791f6737b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxpcm9uJTIwbWFuJTIwc3VpdHxlbnwwfHx8fDE3NTk0NzAzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iron man suit"
+    },
+    {
+      "id": "suit-mark-3",
+      "description": "Iron Man Mark III suit",
+      "imageUrl": "https://images.unsplash.com/photo-1657558045647-0b4b2e40778c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxpcm9uJTIwbWFuJTIwc3VpdHxlbnwwfHx8fDE3NTk0NzAzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iron man suit"
+    },
+    {
+      "id": "suit-mark-7",
+      "description": "Iron Man Mark VII suit",
+      "imageUrl": "https://images.unsplash.com/photo-1630763882488-73a2d2267c0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxpcm9uJTIwbWFuJTIwc3VpdHxlbnwwfHx8fDE3NTk0NzAzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iron man suit"
+    },
+    {
+      "id": "suit-mark-42",
+      "description": "Iron Man Mark XLII suit",
+      "imageUrl": "https://images.unsplash.com/photo-1623984109622-f9c970ba32fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpcm9uJTIwbWFuJTIwc3VpdHxlbnwwfHx8fDE3NTk0NzAzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iron man suit"
+    },
+    {
+      "id": "suit-mark-50",
+      "description": "Iron Man Mark L suit",
+      "imageUrl": "https://images.unsplash.com/photo-1650610276333-cb64e6724519?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxpcm9uJTIwbWFuJTIwc3VpdHxlbnwwfHx8fDE3NTk0NzAzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iron man suit"
+    },
+    {
+      "id": "suit-mark-85",
+      "description": "Iron Man Mark LXXXV suit",
+      "imageUrl": "https://images.unsplash.com/photo-1636840438199-9125cd03c3b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxpcm9uJTIwbWFuJTIwc3VpdHxlbnwwfHx8fDE3NTk0NzAzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iron man suit"
+    },
+    {
+      "id": "suit-hulkbuster",
+      "description": "Hulkbuster suit",
+      "imageUrl": "https://images.unsplash.com/photo-1679488550852-0a3440d100bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxodWxrYnVzdGVyJTIwc3VpdHxlbnwwfHx8fDE3NTk0NzAzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hulkbuster suit"
+    },
+    {
+      "id": "suit-war-machine",
+      "description": "War Machine suit",
+      "imageUrl": "https://images.unsplash.com/photo-1718453908987-7fd74de1af03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3YXIlMjBtYWNoaW5lJTIwc3VpdHxlbnwwfHx8fDE3NTk0NzAzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "war machine suit"
+    },
+    {
+      "id": "char-tony-stark",
+      "description": "Profile of Tony Stark",
+      "imageUrl": "https://images.unsplash.com/photo-1705478563275-a4693b6bf2cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0b255JTIwc3Rhcmt8ZW58MHx8fHwxNzU5NDcwMzA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tony stark"
+    },
+    {
+      "id": "char-pepper-potts",
+      "description": "Profile of Pepper Potts",
+      "imageUrl": "https://images.unsplash.com/photo-1586224227943-797b8672ba73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXBwZXIlMjBwb3R0c3xlbnwwfHx8fDE3NTk0NzAzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pepper potts"
+    },
+    {
+      "id": "char-james-rhodes",
+      "description": "Profile of James Rhodes",
+      "imageUrl": "https://images.unsplash.com/photo-1732565277370-874e0dc0aac5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqYW1lcyUyMHJob2Rlc3xlbnwwfHx8fDE3NTk0NzAzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "james rhodes"
+    },
+    {
+      "id": "char-happy-hogan",
+      "description": "Profile of Happy Hogan",
+      "imageUrl": "https://images.unsplash.com/photo-1625256218896-38e89c10e452?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFwcHklMjBob2dhbnxlbnwwfHx8fDE3NTk0NzAzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy hogan"
+    },
+    {
+      "id": "char-obadiah-stane",
+      "description": "Profile of Obadiah Stane",
+      "imageUrl": "https://images.unsplash.com/photo-1500239038240-9b3b8bac73c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxvYmFkaWFoJTIwc3RhbmV8ZW58MHx8fHwxNzU5NDcwMzA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "obadiah stane"
+    },
+    {
+      "id": "char-justin-hammer",
+      "description": "Profile of Justin Hammer",
+      "imageUrl": "https://images.unsplash.com/photo-1646474308001-0306f89489ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxqdXN0aW4lMjBoYW1tZXJ8ZW58MHx8fHwxNzU5NDcwMzA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "justin hammer"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Concept art of Stark Tower",
+      "imageUrl": "https://images.unsplash.com/photo-1660385320742-c28059991ae3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdGFyayUyMHRvd2VyfGVufDB8fHx8MTc1OTQ3MDMwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stark tower"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Schematics for the Arc Reactor",
+      "imageUrl": "https://images.unsplash.com/photo-1551693539-4782ddb413b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcmMlMjByZWFjdG9yfGVufDB8fHx8MTc1OTQ3MDMwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "arc reactor"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Early concept for the Mark III helmet",
+      "imageUrl": "https://images.unsplash.com/photo-1755359494724-7d9f74874275?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxpcm9uJTIwbWFuJTIwaGVsbWV0fGVufDB8fHx8MTc1OTQ3MDMwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iron man helmet"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Behind the scenes of suit testing",
+      "imageUrl": "https://images.unsplash.com/photo-1731152664664-b96a16ab5dbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VpdCUyMHRlc3Rpbmd8ZW58MHx8fHwxNzU5NDcwMzA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "suit testing"
+    },
+    {
+      "id": "gallery-5",
+      "description": "VFX breakdown of a flight sequence",
+      "imageUrl": "https://images.unsplash.com/photo-1640354271078-39497f4d2863?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmbGlnaHQlMjBzZXF1ZW5jZXxlbnwwfHx8fDE3NTk0NzAzMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flight sequence"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Hulkbuster deployment concept",
+      "imageUrl": "https://images.unsplash.com/photo-1659652072298-99dd60154cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxodWxrYnVzdGVyJTIwY29uY2VwdHxlbnwwfHx8fDE3NTk0NzAzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hulkbuster concept"
+    },
+    {
+      "id": "gallery-7",
+      "description": "Nano-tech suit formation",
+      "imageUrl": "https://images.unsplash.com/photo-1756364237224-49a7eef70960?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxuYW5vdGVjaCUyMHN1aXR8ZW58MHx8fHwxNzU5NDcwMzA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nanotech suit"
+    },
+    {
+      "id": "gallery-8",
+      "description": "Iron Legion concept designs",
+      "imageUrl": "https://images.unsplash.com/photo-1737280189441-569dbe56b93a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxpcm9uJTIwbGVnaW9ufGVufDB8fHx8MTc1OTQ3MDMwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "iron legion"
+    }
+  ]
 }
